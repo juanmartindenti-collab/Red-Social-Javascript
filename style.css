@@ -1,0 +1,62 @@
+body{
+    font-family: "Yuyu", sans-serif;
+    background-color: lightblue;
+    margin: 20px auto;
+    text-align: center;
+    max-width: 50%;
+}
+
+h1{
+    color: rgb(64, 64, 166);
+}
+
+button{
+    padding: 8px 12px;
+    margin: 5px;
+    cursor: pointer;
+    background-color: rgb(64, 64, 166);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: .5s all ease;
+}
+
+button:hover{
+    background-color: rgb(85, 114, 193);
+}
+
+form{
+    margin-top: 20px;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    font-size: 20px;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+.postItem{
+    background-color: rgb(129, 140, 140);
+    color: black;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.editForm{
+    display: none;
+    margin-top: 10px;
+}

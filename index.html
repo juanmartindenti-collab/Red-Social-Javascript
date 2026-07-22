@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Social Simple</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Yuyu&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <h1>Red Social Pajarito</h1>
+
+    <ul id="postlist"></ul>
+
+    <h2>¿Qué están pensando?</h2>
+
+    <form id="postform" onsubmit="event.preventDefault();postdata()">
+        <label for="PostTitle">Título:</label>
+        <input type="text" id="PostTitle" required>
+
+        <label for="PostBody">Comentario:</label>
+        <textarea id="PostBody" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
